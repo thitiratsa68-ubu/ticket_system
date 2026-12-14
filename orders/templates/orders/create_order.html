@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>จองตั๋ว</title>
+</head>
+<body>
+  <h1>จองตั๋ว (ใบละ {{ ticket_price }} บาท)</h1>
+
+  <form method="post">
+    {% csrf_token %}
+    <label for="quantity">จำนวนตั๋ว:</label>
+    <input type="number" id="quantity" name="quantity" value="1" min="1" required>
+    <button type="submit">ยืนยันและไปหน้าชำระเงิน</button>
+  </form>
+</body>
+</html>
